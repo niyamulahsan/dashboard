@@ -1,4 +1,4 @@
-# bscode
+# dashboard (bscode)
 
 Bootstrap 5.3 dashboard scaffold with SCSS, dark/light theming, and
 [Vite+](https://viteplus.dev).
