@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon/favicon.ico" />
+    <title>Bootstrap Scaffold</title>
+  </head>
+
+  <body>
+    <main class="container-fluid d-flex justify-content-center align-items-center vh-100">
+      <div class="row">
+        <div class="col-12">
+          <div class="card card-body border-0 bg-transparent">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <img src="../assets/images/logo.png" alt="bscode" style="max-height: 50px" />
+              <h5 class="text-center text-uppercase m-0">Register</h5>
+            </div>
+            <p v-if="errorMessage" class="text-center alert alert-danger text-danger py-1 mb-2">{{ errorMessage }}</p>
+            <form action="">
+              <div class="mb-2">
+                <input type="text" class="form-control" id="name" placeholder="Enter your name..." />
+                <span v-if="errorMessage" class="text-danger form-text"> this is error message </span>
+              </div>
+              <div class="mb-2">
+                <input type="email" class="form-control" id="email" placeholder="Enter your email..." />
+                <span v-if="errorMessage" class="text-danger form-text"> this is error message </span>
+              </div>
+              <div class="mb-2">
+                <div class="input-group">
+                  <input type="password" class="form-control" placeholder="Enter your password..." aria-describedby="basic-addon2" />
+                  <span class="input-group-text" id="basic-addon2">
+                    <i class="bi bi-eye"></i>
+                  </span>
+                </div>
+                <span v-if="errorMessage" class="text-danger form-text"> this is error message </span>
+              </div>
+              <div class="mb-2">
+                <div class="d-flex">
+                  <div class="input-group me-2">
+                    <input type="password" class="form-control" placeholder="Confirm your password..." aria-describedby="basic-addon2" />
+                    <span class="input-group-text" id="basic-addon2">
+                      <i class="bi bi-eye"></i>
+                    </span>
+                  </div>
+                  <button class="btn btn-primary d-flex flex-shrink-0 flex-nowrap">
+                    <span class="me-1">Signup</span>
+                    <i class="bi bi-person-plus"></i>
+                  </button>
+                </div>
+                <span v-if="errorMessage" class="text-danger form-text"> this is error message </span>
+              </div>
+            </form>
+            <div class="d-flex justify-content-between">
+              <span>Already have an account?</span>
+              <a href="#" class="text-decoration-none">Login</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="../main.ts"></script>
+  </body>
+</html>

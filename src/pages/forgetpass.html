@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon/favicon.ico" />
+    <title>Bootstrap Scaffold</title>
+  </head>
+
+  <body>
+    <main class="container-fluid d-flex justify-content-center align-items-center vh-100">
+      <div class="row">
+        <div class="col-12">
+          <div class="card card-body border-0 bg-transparent">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <img src="../assets/images/logo.png" alt="bscode" style="max-height: 50px" />
+              <h5 class="text-center text-uppercase m-0">Forget Password</h5>
+            </div>
+            <p v-if="errorMessage" class="text-center alert alert-danger text-danger py-1 mb-2">{{ errorMessage }}</p>
+            <form action="">
+              <div class="d-flex mb-2">
+                <input
+                  type="text"
+                  class="form-control me-2"
+                  placeholder="Enter your email..."
+                  aria-label="Recipient’s username"
+                  aria-describedby="basic-addon2"
+                />
+                <button class="btn btn-primary d-flex flex-shrink-0 flex-nowrap">
+                  <span class="me-1">Reset Link</span>
+                  <i class="bi bi-send"></i>
+                </button>
+              </div>
+            </form>
+            <div class="text-start">
+              <a href="#" class="nav nav-link p-0">
+                <i class="bi bi-chevron-left"></i>
+                <span class="text-decoration-none">Back to login</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="../main.ts"></script>
+  </body>
+</html>
